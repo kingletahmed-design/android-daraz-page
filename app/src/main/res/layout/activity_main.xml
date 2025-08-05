@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="162dp"
+        android:layout_height="152dp"
+
+        android:src="@drawable/img1"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"></ImageView>
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:textSize="@dimen/_11ssp"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:text="Oops, there seems to be an error"
+        app:layout_constraintTop_toBottomOf="@+id/img1"
+        >
+
+    </TextView>
+
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:textSize="@dimen/_11ssp"
+        android:textStyle="bold"
+        android:text="Please check your internet connection and try again "
+        app:layout_constraintTop_toBottomOf="@+id/txt1"
+        >
+    </TextView>
+    <Button
+        android:id="@+id/btn01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/txt2"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:backgroundTint="#FF5722"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Try again">
+    </Button>
+
+
+    <TextView
+        android:id="@+id/txt3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="9032183902"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn01"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/_70sdp">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/txtside"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@id/img1"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="@dimen/_30sdp"
+        android:layout_marginBottom="@dimen/_200sdp"
+        android:text="My orders"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintTop_toTopOf="parent"
+        ></TextView>
+
+
+    <ImageView
+        android:layout_width="10dp"
+        android:layout_height="20dp"
+        android:src="@drawable/backicon"
+        app:layout_constraintBottom_toBottomOf="@+id/txtside"
+        app:layout_constraintEnd_toStartOf="@+id/txtside"
+        android:layout_marginEnd="@dimen/_10sdp"
+
+
+        >
+
+    </ImageView>
+
+
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
